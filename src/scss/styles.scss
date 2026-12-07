@@ -1,3 +1,7 @@
+@use "./base";
+@use "./components";
+@use "./util";
+
 header {
   display: flex;
   place-content: center center;
