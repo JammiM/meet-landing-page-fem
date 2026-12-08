@@ -1,1 +1,12 @@
 @use "../util" as u;
+
+/* red-hat-display-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Display";
+  font-style: normal;
+  font-weight: 400;
+  src:
+    url("../../fonts/red-hat-display-v21-latin-regular.woff2") format("woff2"),
+    url("../../fonts/red-hat-display-v21-latin-regular.ttf") format("truetype");
+}
