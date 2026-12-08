@@ -2,4 +2,83 @@
   --mobile-width: 23.4375em; // 375px
   --tablet-width: 48em; // 768px
   --desktop-width: 90em; // 1440px
+  --c-cyan-600: #4d96a9;
+  --c-cyan-300: #8fe3f9;
+  --c-purple-600: #855fb1;
+  --c-purple-300: #d9b8ff;
+  --c-white: #fafafa;
+  --c-slate-900: #28283d;
+  --c-slate-600: #87879d;
+  --c-slate-300: #d1d1df;
+  --f-xlg: clamp(2.5rem, 1.9718rem + 2.2535vw, 4rem); // 64 - 40
+  --f-lg: clamp(2rem, 1.8239rem + 0.7512vw, 2.5rem); // 40 - 32
+  --f-med: clamp(0.75rem, 0.662rem + 0.3755vw, 1rem); // 16 - 12
+  --f-sm: clamp(1rem, 0.956rem + 0.1878vw, 1.125rem); // 18 - 16
+  --f-body: u.rem(16);
+
+  .text-preset-1 {
+    // 64 - 40
+
+    font-size: 2.5rem;
+    font-size: var(--f-xlg);
+    letter-spacing: 0;
+
+    // Red Hat Display Black
+    line-height: 110%;
+  }
+
+  .text-preset-2 {
+    // 40 - 32
+
+    font-size: 2rem;
+    font-size: var(--f-lg);
+    letter-spacing: 0;
+
+    //  Red Hat Display Black
+    line-height: 110%;
+  }
+
+  .text-preset-3 {
+    // 16 - 12
+
+    font-size: 0.75rem;
+    font-size: var(--f-med);
+    letter-spacing: 4px;
+
+    //  Red Hat Display Black
+    line-height: 110%;
+  }
+
+  .text-preset-4 {
+    font-size: 1rem;
+    font-size: var(--f-sm);
+    letter-spacing: 0;
+
+    // 18 - 16
+    line-height: 150%;
+
+    // Red Hat Display Medium
+  }
+
+  .text-preset-5 {
+    font-size: var(--f-body);
+    letter-spacing: 0;
+
+    // Red Hat Display Black
+    line-height: 150%;
+  }
+
+  // Spacing
+
+  --s-1400: u.rem(112);
+  --s-1000: u.rem(80);
+  --s-900: u.rem(72);
+  --s-800: u.rem(64);
+  --s-700: u.rem(56);
+  --s-500: u.rem(40);
+  --s-400: u.rem(32);
+  --s-300: u.rem(24);
+  --s-200: u.rem(16);
+  --s-100: u.rem(8);
+  --s-50: u.rem(4);
 }

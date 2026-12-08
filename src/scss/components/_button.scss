@@ -1,1 +1,8 @@
 @use "../util" as u;
+
+.button {
+  width: u.rem(193);
+  height: u.rem(56);
+  padding-block: u.rem(16);
+  padding-inline: u.rem(40);
+}

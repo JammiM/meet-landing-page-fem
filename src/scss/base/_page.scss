@@ -6,6 +6,7 @@
     calc(1.472rem + 2.254vh),
     3.5rem
   ) clamp(4rem, calc(3.824rem + 0.751vh), 4.5rem); // 56px - 32 px
+
   padding-inline: clamp(2rem, calc(0.944rem + 4.507vw), 5rem); // 80px - 32 px
 }
 
