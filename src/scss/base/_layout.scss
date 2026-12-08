@@ -1,1 +1,29 @@
 @use "../util" as u;
+
+body {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.meeting-section {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.meeting-images {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.circle {
+  width: 56px;
+  height: 56px;
+
+  // 136 H
+  border: 1px solid grey;
+  border-radius: 50%;
+}

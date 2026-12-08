@@ -1,0 +1,53 @@
+@use "../util" as u;
+
+.meeting-section {
+  padding-block: clamp(
+    2rem,
+    calc(1.472rem + 2.254vh),
+    3.5rem
+  ) clamp(4rem, calc(3.824rem + 0.751vh), 4.5rem); // 56px - 32 px
+  padding-inline: clamp(2rem, calc(0.944rem + 4.507vw), 5rem); // 80px - 32 px
+}
+
+.header {
+  padding-block-end: clamp(2rem, 1.296rem + 3.005vw, 4rem); // 64px - 32px
+
+  .logo-container {
+    display: flex;
+    padding-block: clamp(3rem, 2.296rem + 3.005vw, 5rem) u.rem(64);
+    place-content: center;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    /* Desktop */
+    @media (width > 90em) {
+      flex-direction: row;
+    }
+
+    .mobile-image {
+      width: 100%;
+      min-height: 303px;
+      background: url("../../assets/tablet/image-hero.png") no-repeat scroll
+        center top;
+
+      @media (width > 90em) {
+        display: none;
+      }
+    }
+
+    .header-hero-image-right,
+    .header-hero-image-left {
+      display: none;
+
+      @media (width > 90em) {
+        display: block;
+      }
+    }
+  }
+}

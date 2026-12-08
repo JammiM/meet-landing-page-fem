@@ -1,7 +1,5 @@
 :root {
-  --c-red: hsl(0deg 78% 62%);
-}
-
-body {
-  min-height: 100dvh;
+  --mobile-width: 23.4375em; // 375px
+  --tablet-width: 48em; // 768px
+  --desktop-width: 90em; // 1440px
 }
