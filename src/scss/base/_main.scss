@@ -1,1 +1,25 @@
 @use "../util" as u;
+
+.meetings {
+  .meetings-image-box {
+    padding-block: u.rem(64);
+  }
+
+  .meetings-text-box {
+    text-align: center;
+  }
+
+  .meetings-title {
+    color: var(--c-cyan-600);
+    text-transform: uppercase;
+  }
+
+  .meetings-sub-title {
+    color: var(--c-slate-900);
+    padding-block: u.rem(16) u.rem(32);
+  }
+
+  .meetings-description {
+    color: var(--c-slate-600);
+  }
+}

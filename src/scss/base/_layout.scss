@@ -7,27 +7,30 @@ body {
   justify-content: space-between;
 }
 
-.meeting-section {
+.meetings {
   display: flex;
+  width: min(u.rem(1120), calc(100% - u.rem(64)));
   flex-direction: column;
-  text-align: center;
-}
+  align-items: center;
+  margin-inline: auto;
 
-.meeting-images {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
+  .meetings-text-box {
+    width: min(u.rem(504), 100%);
+    padding-block-end: clamp(4rem, 3.824rem + 0.751vw, 4.5rem); // 72 - 64
+  }
 }
 
 .footer {
   display: flex;
   padding-block: clamp(4rem, 2.944rem + 4.507vw, 7rem);
-  padding-inline: clamp(2rem, 0.944rem + 4.507vw, 5rem); // 80 32
+
+  // padding-inline: clamp(2rem, 0.944rem + 4.507vw, 5rem); // 80 32
   place-content: center;
 
   .content-wrapper {
+    // outline: 1px solid red;
     display: flex;
-    max-width: 1120px;
+    width: min(u.rem(1120), calc(100% - u.rem(64)));
     flex-direction: column;
     gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem);
 
