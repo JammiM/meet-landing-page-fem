@@ -18,52 +18,47 @@
 
   .text-preset-1 {
     // 64 - 40
-    color: var(--c-slate-900);
     font-family: "Red Hat Display", sans-serif;
-    font-size: 2.5rem;
     font-size: var(--f-xlg);
+    font-weight: 900;
     letter-spacing: 0;
-    line-height: 110%;
+    line-height: 1.1;
   }
 
   .text-preset-2 {
-    // 40 - 32
-
-    color: var(--c-slate-900);
     font-family: "Red Hat Display", sans-serif;
-    font-size: 2rem;
     font-size: var(--f-lg);
+    // 40 - 32
+    font-weight: 900;
     letter-spacing: 0;
-    line-height: 110%;
+    line-height: 1.1;
   }
 
   .text-preset-3 {
-    // 16 - 12
-
-    color: var(--c-cyan-600);
     font-family: "Red Hat Display", sans-serif;
-    font-size: 0.75rem;
     font-size: var(--f-med);
+    // 16 - 12
+    font-weight: 900;
     letter-spacing: 4px;
-    line-height: 110%;
+    line-height: 1.1;
   }
 
   .text-preset-4 {
-    color: var(--c-slate-900);
     font-family: "Red Hat Display", sans-serif;
-    font-size: 1rem;
     font-size: var(--f-sm);
+    font-weight: 500; // Medium
     letter-spacing: 0;
 
     // 18 - 16
-    line-height: 150%;
+    line-height: 1.1;
   }
 
   .text-preset-5 {
     font-family: "Red Hat Display", sans-serif;
     font-size: var(--f-body);
+    font-weight: 900;
     letter-spacing: 0;
-    line-height: 150%;
+    line-height: 1.5;
   }
 
   // Spacing

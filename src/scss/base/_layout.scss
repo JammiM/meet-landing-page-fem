@@ -18,3 +18,21 @@ body {
   flex-direction: row;
   justify-content: center;
 }
+
+.footer {
+  display: flex;
+  padding-block: clamp(4rem, 2.944rem + 4.507vw, 7rem);
+  padding-inline: clamp(2rem, 0.944rem + 4.507vw, 5rem); // 80 32
+  place-content: center;
+
+  .content-wrapper {
+    display: flex;
+    max-width: 1120px;
+    flex-direction: column;
+    gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem);
+
+    @media (width > 90em) {
+      flex-direction: row;
+    }
+  }
+}

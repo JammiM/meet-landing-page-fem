@@ -1,25 +1,18 @@
 @use "../util" as u;
 
 .footer {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 24px;
-  padding-block: 64px;
-  padding-inline: 32px;
+  background-color: var(--c-cyan-600);
+  color: var(--c-white);
   text-align: center;
 
-  /* Tablet */
-  @media (width > 48em) {
-    flex-direction: row;
-    justify-content: space-around;
+  .content-wrapper {
+    @media (width > 90em) {
+      flex-direction: row;
+    }
   }
 
   /* Desktop */
   @media (width > 90em) {
-    flex-direction: row;
-    justify-content: space-around;
-    padding-block: 112px;
-    padding-inline: 80px;
+    text-align: justify;
   }
 }
