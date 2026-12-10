@@ -12,7 +12,7 @@
       url("../../assets/mobile/jpg/image-footer.jpg") type("image/jpg")
     );
 
-  @media (width >= 768px) {
+  @media (width > 48em) {
     background:
       var(--cyan-overlay), url("../../assets/tablet/jpg/image-footer.jpg");
     background-image:
@@ -24,7 +24,7 @@
       );
   }
 
-  @media (width >= 1024px) {
+  @media (width > 90em) {
     background:
       var(--cyan-overlay), url("../../assets/desktop/jpg/image-footer.jpg");
     background-image:

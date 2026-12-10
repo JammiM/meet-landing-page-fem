@@ -1,4 +1,7 @@
 :root {
+  $breakpoint-tablet: 48em;
+  $breakpoint-desktop: 90em;
+
   --mobile-width: 23.4375em; // 375px
   --tablet-width: 48em; // 768px
   --desktop-width: 90em; // 1440px
@@ -17,10 +20,7 @@
   --f-body: u.rem(16);
 
   /* 70% opacity */
-  --cyan-overlay: linear-gradient(
-    rgb(37 92 106 / 70%),
-    rgb(37 92 106 / 70%)
-  );
+  --cyan-overlay: linear-gradient(rgb(37 92 106 / 70%), rgb(37 92 106 / 70%));
 
   .text-preset-1 {
     // 64 - 40
