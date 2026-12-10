@@ -22,53 +22,6 @@
   /* 70% opacity */
   --cyan-overlay: linear-gradient(rgb(37 92 106 / 70%), rgb(37 92 106 / 70%));
 
-  .text-preset-1 {
-    // 64 - 40
-    font-family: "Red Hat Display Black", sans-serif;
-    font-size: var(--f-xlg);
-    font-weight: 900;
-    letter-spacing: 0;
-    line-height: 1.1;
-  }
-
-  .text-preset-2 {
-    font-family: "Red Hat Display Black", sans-serif;
-    font-size: var(--f-lg);
-
-    // 40 - 32
-    font-weight: 900;
-    letter-spacing: 0;
-    line-height: 1.1;
-  }
-
-  .text-preset-3 {
-    font-family: "Red Hat Display Black", sans-serif;
-    font-size: var(--f-med);
-
-    // 16 - 12
-    font-weight: 900;
-    letter-spacing: 4px;
-    line-height: 1.1;
-  }
-
-  .text-preset-4 {
-    font-family: "Red Hat Display", sans-serif;
-    font-size: var(--f-sm);
-    font-weight: 500; // Medium
-    letter-spacing: 0;
-
-    // 18 - 16
-    line-height: 1.1;
-  }
-
-  .text-preset-5 {
-    font-family: "Red Hat Display Black", sans-serif;
-    font-size: var(--f-body);
-    font-weight: 900;
-    letter-spacing: 0;
-    line-height: 1.5;
-  }
-
   // Spacing
 
   --s-1400: u.rem(112);
@@ -82,4 +35,51 @@
   --s-200: u.rem(16);
   --s-100: u.rem(8);
   --s-50: u.rem(4);
+}
+
+.text-preset-1 {
+  // 64 - 40
+  font-family: "Red Hat Display Black", sans-serif;
+  font-size: var(--f-xlg);
+  font-weight: 900;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+.text-preset-2 {
+  font-family: "Red Hat Display Black", sans-serif;
+  font-size: var(--f-lg);
+
+  // 40 - 32
+  font-weight: 900;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+.text-preset-3 {
+  font-family: "Red Hat Display Black", sans-serif;
+  font-size: var(--f-med);
+
+  // 16 - 12
+  font-weight: 900;
+  letter-spacing: 4px;
+  line-height: 1.1;
+}
+
+.text-preset-4 {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: var(--f-sm);
+  font-weight: 500; // Medium
+  letter-spacing: 0;
+
+  // 18 - 16
+  line-height: 1.1;
+}
+
+.text-preset-5 {
+  font-family: "Red Hat Display Black", sans-serif;
+  font-size: var(--f-body);
+  font-weight: 900;
+  letter-spacing: 0;
+  line-height: 1.5;
 }
