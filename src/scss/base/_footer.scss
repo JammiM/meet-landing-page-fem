@@ -11,11 +11,6 @@
       url("../../assets/mobile/webp/image-footer.webp") type("image/webp"),
       url("../../assets/mobile/jpg/image-footer.jpg") type("image/jpg")
     );
-  background-position: center, center;
-  background-repeat: no-repeat, no-repeat;
-  background-size: cover, cover;
-  color: var(--c-white);
-  text-align: center;
 
   @media (width >= 768px) {
     background:
@@ -40,6 +35,12 @@
         url("../../assets/desktop/jpg/image-footer.jpg") type("image/jpg")
       );
   }
+
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: cover, cover;
+  color: var(--c-white);
+  text-align: center;
 
   // min-height: 400px;
 
