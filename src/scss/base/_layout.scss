@@ -28,10 +28,10 @@ body {
   place-content: center;
 
   .content-wrapper {
-    // outline: 1px solid red;
     display: flex;
     width: min(u.rem(1120), calc(100% - u.rem(64)));
     flex-direction: column;
+    align-items: center;
     gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem);
 
     @media (width > 90em) {
