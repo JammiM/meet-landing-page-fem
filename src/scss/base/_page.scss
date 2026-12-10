@@ -28,7 +28,7 @@ body {
 
     .mobile-image {
       width: 100%;
-      min-height: 303px;
+      min-height: u.rem(303);
       background: url("../../assets/tablet/png/image-hero.png");
       background-image: image-set(
         url("../../assets/tablet/avif/image-hero.avif") type("image/avif"),
@@ -49,6 +49,34 @@ body {
 
       @media (width > 90em) {
         display: block;
+      }
+    }
+
+    .header-hero-block {
+      display: flex;
+      max-width: min(u.rem(448.3), 100%);
+      flex-direction: column;
+      gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem); // 24 -32
+
+      /* Desktop */
+      @media (width > 90em) {
+        margin-inline: u.rem(112);
+      }
+
+      .header-title {
+        color: var(--c-slate-900);
+      }
+
+      .header-title-muted {
+        color: var(--c-slate-600);
+      }
+
+      .hero-btn-holder {
+        color: var(--c-white);
+
+        .button {
+          color: var(--c-white);
+        }
       }
     }
   }
