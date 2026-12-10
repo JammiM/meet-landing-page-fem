@@ -75,13 +75,8 @@ body {
 
       .hero-btn-holder {
         display: flex;
-        color: var(--c-white);
         gap: u.rem(16);
         place-content: center;
-
-        .button {
-          color: var(--c-white);
-        }
       }
     }
   }
