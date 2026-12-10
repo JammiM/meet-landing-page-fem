@@ -3,6 +3,36 @@
 .button {
   width: u.rem(193);
   height: u.rem(56);
+  border: none;
+
+  // background-color: red;
+  border-radius: 30px;
   padding-block: u.rem(16);
   padding-inline: u.rem(40);
+}
+
+.purple-btn {
+  background-color: var(--c-purple-600);
+  color: var(--c-white);
+
+  .download-version {
+    // color: var(--c-purple-300);
+  }
+
+  &:hover {
+    background-color: var(--c-purple-300);
+  }
+}
+
+.cyan-btn {
+  background-color: var(--c-cyan-600);
+  color: var(--c-white);
+
+  .download-version {
+    // color: var(--c-cyan-300);
+  }
+
+  &:hover {
+    background-color: var(--c-cyan-300);
+  }
 }
