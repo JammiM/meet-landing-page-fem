@@ -10,3 +10,14 @@
     url("../../fonts/red-hat-display-v21-latin-regular.woff2") format("woff2"),
     url("../../fonts/red-hat-display-v21-latin-regular.ttf") format("truetype");
 }
+
+/* red-hat-display-900 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Display Black";
+  font-style: normal;
+  font-weight: 900;
+  src:
+    url("../fonts/red-hat-display-v21-latin-900.woff2") format("woff2"),
+    url("../fonts/red-hat-display-v21-latin-900.ttf") format("truetype");
+}
