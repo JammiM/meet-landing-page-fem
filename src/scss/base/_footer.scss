@@ -1,9 +1,47 @@
 @use "../util" as u;
 
 .footer {
-  background-color: var(--c-cyan-600);
+  width: 100%;
+  background:
+    var(--cyan-overlay), url("../../assets/mobile/jpg/image-footer.jpg");
+  background-image:
+    var(--cyan-overlay),
+    image-set(
+      url("../../assets/mobile/avif/image-footer.avif") type("image/avif"),
+      url("../../assets/mobile/webp/image-footer.webp") type("image/webp"),
+      url("../../assets/mobile/jpg/image-footer.jpg") type("image/jpg")
+    );
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: cover, cover;
   color: var(--c-white);
   text-align: center;
+
+  @media (width >= 768px) {
+    background:
+      var(--cyan-overlay), url("../../assets/tablet/jpg/image-footer.jpg");
+    background-image:
+      var(--cyan-overlay),
+      image-set(
+        url("../../assets/tablet/avif/image-footer.avif") type("image/avif"),
+        url("../../assets/tablet/webp/image-footer.webp") type("image/webp"),
+        url("../../assets/mobile/jpg/image-footer.jpg") type("image/jpg")
+      );
+  }
+
+  @media (width >= 1024px) {
+    background:
+      var(--cyan-overlay), url("../../assets/desktop/jpg/image-footer.jpg");
+    background-image:
+      var(--cyan-overlay),
+      image-set(
+        url("../../assets/desktop/avif/image-footer.avif") type("image/avif"),
+        url("../../assets/desktop/webp/image-footer.webp") type("image/webp"),
+        url("../../assets/desktop/jpg/image-footer.jpg") type("image/jpg")
+      );
+  }
+
+  // min-height: 400px;
 
   .content-wrapper {
     @media (width > 90em) {

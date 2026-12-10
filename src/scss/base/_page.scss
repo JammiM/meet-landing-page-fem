@@ -29,8 +29,14 @@ body {
     .mobile-image {
       width: 100%;
       min-height: 303px;
-      background: url("../../assets/tablet/image-hero.png") no-repeat scroll
-        center top;
+      background: url("../../assets/tablet/png/image-hero.png");
+      background-image: image-set(
+        url("../../assets/tablet/avif/image-hero.avif") type("image/avif"),
+        url("../../assets/tablet/webp/image-hero.webp") type("image/webp"),
+        url("../../assets/tablet/png/image-hero.png") type("image/png")
+      );
+      background-position: center, center;
+      background-repeat: no-repeat, no-repeat;
 
       @media (width > 90em) {
         display: none;

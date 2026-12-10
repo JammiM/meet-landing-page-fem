@@ -16,6 +16,12 @@
   --f-sm: clamp(1rem, 0.956rem + 0.1878vw, 1.125rem); // 18 - 16
   --f-body: u.rem(16);
 
+  /* 70% opacity */
+  --cyan-overlay: linear-gradient(
+    rgb(37 92 106 / 70%),
+    rgb(37 92 106 / 70%)
+  );
+
   .text-preset-1 {
     // 64 - 40
     font-family: "Red Hat Display", sans-serif;
