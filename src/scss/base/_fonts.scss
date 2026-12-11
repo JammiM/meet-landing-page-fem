@@ -1,5 +1,3 @@
-@use "../util" as u;
-
 /* red-hat-display-regular - latin */
 @font-face {
   font-display: swap;
@@ -11,10 +9,21 @@
     url("../../fonts/red-hat-display-v21-latin-regular.ttf") format("truetype");
 }
 
+/* red-hat-display-500 - latin  */
+@font-face {
+  font-display: swap;
+  font-family: "Red Hat Display";
+  font-style: normal;
+  font-weight: 500;
+  src:
+    url("../../fonts/red-hat-display-v21-latin-500.woff2") format("woff2"),
+    url("../../fonts/red-hat-display-v21-latin-500.ttf") format("truetype");
+}
+
 /* red-hat-display-900 - latin */
 @font-face {
   font-display: swap;
-  font-family: "Red Hat Display Black";
+  font-family: "Red Hat Display";
   font-style: normal;
   font-weight: 900;
   src:
