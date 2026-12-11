@@ -42,11 +42,30 @@
   color: var(--c-white);
   text-align: center;
 
-  // min-height: 400px;
-
   .content-wrapper {
     @media (width > 90em) {
       flex-direction: row;
+
+      & .footer-box-cell:nth-child(1) {
+        & h2 {
+          text-wrap: wrap;
+        }
+
+        max-width: u.rem(445);
+        flex: 1;
+        text-wrap: wrap;
+      }
+
+      & .footer-box-cell:nth-child(2) {
+        max-width: u.rem(355);
+        flex: 1;
+      }
+
+      & .footer-box-cell:nth-child(3) {
+        max-width: u.rem(256);
+        flex: 1;
+        justify-items: self-end;
+      }
     }
   }
 
