@@ -9,14 +9,14 @@
   </head>
   <body>
     <header class="header">
-      <div class="logo-container">
+      <div class="header__logo">
         <img src="./src/assets/logo.svg" alt="" width="119" height="28" />
       </div>
 
-      <section class="hero-section">
-        <div class="mobile-image"></div>
+      <section class="header__hero">
+        <div class="header__image--center"></div>
 
-        <picture class="header-hero-image-left">
+        <picture class="header__image--left">
           <source
             srcset="./src/assets/desktop/avif/image-hero-left.avif"
             type="image/avif"
@@ -32,32 +32,32 @@
           />
         </picture>
 
-        <div class="header-hero-block">
-          <h1 class="header-title text-preset-1">
+        <div class="header__text-block">
+          <h1 class="header__title text-preset-1">
             Group Chat <br />for Everyone
           </h1>
-          <p class="header-title-muted text-preset-4">
+          <p class="header__title--muted text-preset-4">
             Meet makes it easy to connect with others face-to-face virtually and
             collaborate across any device.
           </p>
 
-          <div class="hero-btn-holder">
+          <div class="header__btn-list">
             <button
               type="button"
-              class="header-hero-button--download button cyan-btn text-preset-5"
+              class="header__button header__button--primary button cyan-btn text-preset-5"
             >
               Download <span class="download-version">v1.3</span>
             </button>
             <button
               type="button"
-              class="header-hero-button--what button purple-btn text-preset-5"
+              class="header__button header__button--primary button purple-btn text-preset-5"
             >
               What is it?
             </button>
           </div>
         </div>
 
-        <picture class="header-hero-image-right">
+        <picture class="header__image--right">
           <source
             srcset="./src/assets/desktop/avif/image-hero-right.avif"
             type="image/avif"
