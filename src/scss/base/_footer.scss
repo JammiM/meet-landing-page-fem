@@ -1,79 +1,67 @@
 @use "../util" as u;
 
-.footer {
-  position: relative;
-  z-index: 1; /* Sits below the divider */
-  width: 100%;
-  padding-top: 92px;
-  margin-top: -28px; /* Pulls the footer up to the center of the circle */
-  background:
-    var(--cyan-overlay), url("../../assets/mobile/jpg/image-footer.jpg");
+@mixin footer-bg($device) {
   background-image:
     var(--cyan-overlay),
     image-set(
-      url("../../assets/mobile/avif/image-footer.avif") type("image/avif"),
-      url("../../assets/mobile/webp/image-footer.webp") type("image/webp"),
-      url("../../assets/mobile/jpg/image-footer.jpg") type("image/jpg")
+      url("../../assets/#{$device}/avif/image-footer.avif") type("image/avif"),
+      url("../../assets/#{$device}/webp/image-footer.webp") type("image/webp"),
+      url("../../assets/#{$device}/jpg/image-footer.jpg") type("image/jpeg")
     );
-  background-position: center, center;
-  background-repeat: no-repeat, no-repeat;
-  background-size: cover, cover;
+}
+
+.footer {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: u.rem(-28);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   color: var(--c-white);
+  padding-block: u.rem(92) clamp(4rem, 2.944rem + 4.507vw, 7rem);
   text-align: center;
 
+  @include footer-bg("mobile");
+
   @media (width > 48em) {
-    background:
-      var(--cyan-overlay), url("../../assets/tablet/jpg/image-footer.jpg");
-    background-image:
-      var(--cyan-overlay),
-      image-set(
-        url("../../assets/tablet/avif/image-footer.avif") type("image/avif"),
-        url("../../assets/tablet/webp/image-footer.webp") type("image/webp"),
-        url("../../assets/mobile/jpg/image-footer.jpg") type("image/jpg")
-      );
+    @include footer-bg("tablet");
   }
 
   @media (width > 90em) {
-    background:
-      var(--cyan-overlay), url("../../assets/desktop/jpg/image-footer.jpg");
-    background-image:
-      var(--cyan-overlay),
-      image-set(
-        url("../../assets/desktop/avif/image-footer.avif") type("image/avif"),
-        url("../../assets/desktop/webp/image-footer.webp") type("image/webp"),
-        url("../../assets/desktop/jpg/image-footer.jpg") type("image/jpg")
-      );
+    @include footer-bg("desktop");
+
+    text-align: start;
   }
 
-  .content-wrapper {
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem);
+
     @media (width > 90em) {
       flex-direction: row;
-
-      & .footer-box-cell:nth-child(1) {
-        & h2 {
-          text-wrap: wrap;
-        }
-
-        max-width: u.rem(445);
-        flex: 1;
-        text-wrap: wrap;
-      }
-
-      & .footer-box-cell:nth-child(2) {
-        max-width: u.rem(355);
-        flex: 1;
-      }
-
-      & .footer-box-cell:nth-child(3) {
-        max-width: u.rem(256);
-        flex: 1;
-        justify-items: self-end;
-      }
     }
   }
 
-  /* Desktop */
-  @media (width > 90em) {
-    text-align: start;
+  &__heading {
+    text-wrap: wrap;
+
+    @media (width > 90em) {
+      max-width: u.rem(445);
+    }
+  }
+
+  &__description {
+    @media (width > 90em) {
+      max-width: u.rem(355);
+    }
+  }
+
+  &__button {
+    @media (width > 90em) {
+      margin-left: auto;
+    }
   }
 }
