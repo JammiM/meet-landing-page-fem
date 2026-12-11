@@ -14,5 +14,9 @@ export default {
           "Expected class selector to match BEM naming convention (e.g., block__element--modifier)",
       },
     ],
+    // Prevents .block .other-block nesting (forces flat BEM selectors)
+    "selector-max-class": 2,
+    // Prevents nesting more than 3 levels deep (block -> element -> modifier/media)
+    "max-nesting-depth": 3,
   },
 };
