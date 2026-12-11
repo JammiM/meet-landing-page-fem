@@ -1,17 +1,34 @@
 @use "../util" as u;
 
-.divider {
+.section-divider {
+  position: relative;
+  z-index: 2;
+  display: grid;
   width: u.rem(56);
-  height: u.rem(136);
+  height: u.rem(56);
+  border: 1px solid var(--c-slate-600);
+  border-radius: 50%;
 
-  .line {
-    border: 1px solid grey;
-  }
+  /* 148px top margin = 64px section gap + 84px vertical line height */
+  margin: u.rem(148) auto u.rem(64);
+  background-color: var(--c-white);
+  color: var(--c-slate-900);
+  place-items: center;
+}
 
-  .circle {
-    width: u.rem(56);
-    height: u.rem(56);
-    border: 1px solid grey;
-    border-radius: 50%;
-  }
+/* Vertical 84px line above the circle */
+.section-divider::before {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  width: 1px;
+  height: u.rem(84);
+  background-color: var(--c-slate-600);
+  content: "";
+  transform: translateX(-50%);
+}
+
+/* Modifier for Divider 02 to remove bottom gap before the overlap */
+.section-divider-footer {
+  margin-bottom: 0;
 }
