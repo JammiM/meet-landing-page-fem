@@ -2,6 +2,7 @@
   "extends": ["html-validate:recommended"],
   "rules": {
     "doctype-style": ["warn"],
-    "void-style": ["warn"]
+    "void-style": ["warn"],
+    "class-pattern": ["error", { "pattern": "bem" }]
   }
 }
