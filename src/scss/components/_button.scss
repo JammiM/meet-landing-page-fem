@@ -1,50 +1,56 @@
 @use "../util" as u;
 
 .button {
-  display: flex;
-  width: u.rem(193);
-  height: u.rem(56);
-  flex-direction: row;
+  $self: &;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: none;
-  border-radius: 30px;
-  gap: u.rem(3);
+  border-radius: u.rem(30);
+  color: var(--c-white);
+  cursor: pointer;
+  gap: u.rem(4);
   padding-block: u.rem(16);
   padding-inline: u.rem(40);
-  place-content: center;
-}
+  transition:
+    background-color 0.2s ease-in-out,
+    color 0.2s ease-in-out;
+  white-space: nowrap;
 
-.purple-btn {
-  background-color: var(--c-purple-600);
-  color: var(--c-white);
+  &--purple {
+    background-color: var(--c-purple-600);
 
-  .download-version {
-    color: var(--c-purple-300);
-  }
+    #{$self}__version {
+      color: var(--c-purple-300);
+      transition: color 0.2s ease-in-out;
+    }
 
-  &:hover {
-    background-color: var(--c-purple-300);
-    color: var(--c-slate-900);
-
-    .download-version {
+    &:hover {
+      background-color: var(--c-purple-300);
       color: var(--c-slate-900);
+
+      #{$self}__version {
+        color: var(--c-slate-900);
+      }
     }
   }
-}
 
-.cyan-btn {
-  background-color: var(--c-cyan-600);
-  color: var(--c-white);
+  &--cyan {
+    background-color: var(--c-cyan-600);
 
-  .download-version {
-    color: var(--c-cyan-300);
-  }
+    #{$self}__version {
+      color: var(--c-cyan-300);
+      transition: color 0.2s ease-in-out;
+    }
 
-  &:hover {
-    background-color: var(--c-cyan-300);
-    color: var(--c-slate-900);
-
-    .download-version {
+    &:hover {
+      background-color: var(--c-cyan-300);
       color: var(--c-slate-900);
+
+      #{$self}__version {
+        color: var(--c-slate-900);
+      }
     }
   }
 }
