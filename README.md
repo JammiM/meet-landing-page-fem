@@ -54,3 +54,13 @@ Users should be able to:
 - [Meta Tag Generator](https://www.w3schools.com/tools/tool_meta_generator.php) - Generate HTML meta tags for SEO and social media (Open Graph, Twitter Cards).
 - [og-image-creator](https://redstudio.ie/og-image-creator)
 - [ogimagemaker](https://ogimagemaker.com/)
+- [realfavicongenerator.net](https://realfavicongenerator.net/)
+- [realfavicongenerator.net/favicon-checker](realfavicongenerator.net/favicon-checker)
+- [opengraph.to/](https://www.opengraph.to/)
+- [color-palette-generator](https://accessibility.build/tools/color-palette-generator)
+- [opengraph.io/og-test](https://www.opengraph.io/og-test)
+- [opengraph.xyz](https://www.opengraph.xyz/)
+- [cssbuttongenerator](https://www.cssbuttongenerator.com/)
+- [contrast-checker](https://coolors.co/contrast-checker/367d8f-ffffff)
+- [spacing-clamp-generator](https://cssclamp.com/spacing-clamp-generator)
+- [cssclamp.com/](https://cssclamp.com/)
