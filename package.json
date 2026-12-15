@@ -7,31 +7,34 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint-css-fix": "npx stylelint '**/*.scss' --fix",
-    "eslint": "npx eslint '**/*.js'",
-    "html-lint": "npm exec html-validate index.html --fix",
+    "lint": "npm run lint:html && npm run lint:scss && npm run lint:js",
+    "lint:html": "html-validate index.html",
     "lint:scss": "stylelint \"**/*.scss\"",
+    "lint:scss:fix": "stylelint \"**/*.scss\" --fix",
+    "lint:js": "eslint \"**/*.js\"",
     "prepare": "simple-git-hooks"
   },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"
   },
   "lint-staged": {
-    "*.scss": "stylelint --fix"
+    "*.html": "html-validate",
+    "*.scss": "stylelint --fix",
+    "*.js": "eslint"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
     "eslint": "^10.14.0",
     "html-validate": "^11.4.0",
     "lint-staged": "^16.4.0",
     "sass": "^1.108.2",
     "simple-git-hooks": "^2.14.0",
-    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint": "^17.16.0",
     "stylelint-config-idiomatic-order": "^10.0.0",
-    "stylelint-scss": "^7.4.0",
-    "@vitejs/devtools": "^0.8.3",
-    "@vitejs/devtools-rolldown": "^0.8.3",
-    "@vitejs/devtools-vite": "^0.8.3",
+    "stylelint-config-standard-scss": "^17.0.0",
     "vite": "^8.4.0"
   }
 }
