@@ -1,7 +1,9 @@
 @use "../util/" as u;
+@use "../base/variables" as v;
 
 .header {
-  padding-block-end: clamp(2rem, 1.296rem + 3.005vw, 4rem); // 64px - 32px
+  overflow-x: clip;
+  padding-block-end: clamp(2rem, 1.296rem + 3.005vw, 4rem); // 32px to 64px
 
   &__logo {
     display: flex;
@@ -16,35 +18,47 @@
     justify-content: center;
     text-align: center;
 
-    /* Desktop */
-    @media (width > 90em) {
+    @media (width > v.$breakpoint-desktop) {
       flex-direction: row;
+      justify-content: space-between;
     }
   }
 
-  &__image--center {
-    width: 100%;
-    min-height: u.rem(303);
-    background: url("../../assets/tablet/png/image-hero.png");
-    background-image: image-set(
-      url("../../assets/tablet/avif/image-hero.avif") type("image/avif"),
-      url("../../assets/tablet/webp/image-hero.webp") type("image/webp"),
-      url("../../assets/tablet/png/image-hero.png") type("image/png")
-    );
-    background-position: center, center;
-    background-repeat: no-repeat, no-repeat;
+  &__image {
+    &--center {
+      width: 110%; // Bleeds slightly past edges just like the mobile/tablet design
+      max-width: u.rem(820);
+      aspect-ratio: 820 / 303;
+      background-image: image-set(
+        url("../../assets/tablet/avif/image-hero.avif") type("image/avif"),
+        url("../../assets/tablet/webp/image-hero.webp") type("image/webp"),
+        url("../../assets/tablet/png/image-hero.png") type("image/png")
+      );
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
 
-    @media (width > 90em) {
+      @media (width > v.$breakpoint-desktop) {
+        display: none;
+      }
+    }
+
+    &--left,
+    &--right {
       display: none;
+
+      @media (width > v.$breakpoint-desktop) {
+        display: block;
+        flex-shrink: 0;
+      }
     }
-  }
 
-  &__image--right,
-  &__image--left {
-    display: none;
+    &--left {
+      margin-inline-start: u.rem(-32);
+    }
 
-    @media (width > 90em) {
-      display: block;
+    &--right {
+      margin-inline-end: u.rem(-32);
     }
   }
 
@@ -52,27 +66,27 @@
     color: var(--c-slate-900);
   }
 
-  &__title--muted {
+  &__description {
     color: var(--c-slate-600);
   }
 
   &__btn-list {
     display: flex;
+    flex-wrap: wrap;
     gap: u.rem(16);
     place-content: center;
   }
 
   &__text-block {
     display: flex;
-    max-width: min(u.rem(448.3), 100%);
+    width: min(u.rem(457), calc(100% - u.rem(48)));
     flex-direction: column;
-    gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem); // 24 -32
-    margin-block-start: clamp(3rem, 2.472rem + 2.254vw, 4.5rem); // 72 -48
+    gap: clamp(1.5rem, 1.324rem + 0.751vw, 2rem); // 24px to 32px
+    margin-block-start: clamp(3rem, 2.472rem + 2.254vw, 4.5rem); // 48px to 72px
 
-    /* Desktop */
-    @media (width > 90em) {
+    @media (width > v.$breakpoint-desktop) {
       margin-block-start: 0;
-      margin-inline: u.rem(112);
+      margin-inline: u.rem(32);
     }
   }
 }
