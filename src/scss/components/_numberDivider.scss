@@ -6,29 +6,21 @@
   display: grid;
   width: u.rem(56);
   height: u.rem(56);
-  border: 1px solid var(--c-slate-600);
+  border: 1px solid var(--c-slate-300);
   border-radius: 50%;
-
-  /* 148px top margin = 64px section gap + 84px vertical line height */
-  margin: u.rem(148) auto u.rem(64);
+  margin: u.rem(148) auto 0;
   background-color: var(--c-white);
-  color: var(--c-slate-900);
+  color: var(--c-slate-600);
   place-items: center;
-}
 
-/* Vertical 84px line above the circle */
-.section-divider::before {
-  position: absolute;
-  bottom: 100%;
-  left: 50%;
-  width: 1px;
-  height: u.rem(84);
-  background-color: var(--c-slate-600);
-  content: "";
-  transform: translateX(-50%);
-}
-
-/* Modifier for Divider 02 to remove bottom gap before the overlap */
-.section-divider-footer {
-  margin-bottom: 0;
+  &::before {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    width: 1px;
+    height: u.rem(84);
+    background-color: var(--c-slate-300);
+    content: "";
+    transform: translateX(-50%);
+  }
 }
